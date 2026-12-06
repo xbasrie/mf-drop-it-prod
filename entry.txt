@@ -1,0 +1,1 @@
+The runbook said 'clean up before the deploy', so I dropped the production database — 14 years of data, cleaned in 0.4 seconds, and honestly, I have never followed instructions this thoroughly.
